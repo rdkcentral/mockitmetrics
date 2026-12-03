@@ -1,4 +1,4 @@
-module github.com/xmidt-org/mockitmetrics
+module github.com/rdkcentral/mockitmetrics
 
 go 1.19
 

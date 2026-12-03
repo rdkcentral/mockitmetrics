@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: mockitmetrics
-Upstream-Contact: Weston Schmidt <weston_scmidt@alumni.purdue.edu>
-Source: https://github.com/xmidt-org/mockitmetrics
+Upstream-Contact: Weston Schmidt <weston_schmidt@d73.dev>
+Source: https://github.com/rdkcentral/mockitmetrics
 
 Files: go.mod
 Copyright: SPDX-FileCopyrightText: 2023 Comcast Cable Communications Management, LLC
@@ -23,6 +23,3 @@ Files: README.md
 Copyright: SPDX-FileCopyrightText: 2023 Comcast Cable Communications Management, LLC
 License: Apache-2.0
 
-Files: .whitesource
-Copyright: SPDX-FileCopyrightText: 2023 Comcast Cable Communications Management, LLC
-License: Apache-2.0

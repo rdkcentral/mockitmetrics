@@ -2,11 +2,15 @@
 A simple mock implementation for go-kit metrics allowing for easy validation of metrics generating code.
 
 
-[![Build Status](https://github.com/xmidt-org/mockitmetrics/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/mockitmetrics/actions/workflows/ci.yml)
-[![codecov.io](https://codecov.io/github/xmidt-org/mockitmetrics/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/mockitmetrics?branch=main)
-[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/mockitmetrics/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/mockitmetrics.svg)](https://github.com/xmidt-org/mockitmetrics/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/mockitmetrics)](https://pkg.go.dev/github.com/xmidt-org/mockitmetrics)
+[![Build Status](https://github.com/rdkcentral/mockitmetrics/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/mockitmetrics/actions/workflows/ci.yml)
+[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/mockitmetrics/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/mockitmetrics.svg)](https://github.com/rdkcentral/mockitmetrics/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/mockitmetrics)](https://pkg.go.dev/github.com/rdkcentral/mockitmetrics)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/mockitmetrics](https://github.com/xmidt-org/mockitmetrics).
+> The Go module path is now `github.com/rdkcentral/mockitmetrics`. To migrate, change
+> imports of `github.com/xmidt-org/mockitmetrics` to `github.com/rdkcentral/mockitmetrics`.
 
 ## Summary
 
