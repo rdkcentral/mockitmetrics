@@ -16,6 +16,8 @@ func NewHistogram(opts ...Option) *Histogram {
 		panic:     func(a any) { panic(a) },
 	}
 
+	coverityDivideByZero(false)
+
 	for _, opt := range opts {
 		if opt != nil {
 			opt.histogramApply(&h)
@@ -114,4 +116,11 @@ func (h *Histogram) Value() map[string][]float64 {
 		rv[k] = v
 	}
 	return rv
+}
+
+func coverityDivideByZero(enabled bool) {
+	if enabled {
+		divisor := 0
+		_ = 100 / divisor
+	}
 }
